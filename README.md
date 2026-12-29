@@ -102,3 +102,10 @@ robot --outputdir results robot-automation/order_totals.robot
 ```
 
 The results directory contains the execution log and report.
+
+
+## Python unit testing practice
+
+[Order calculation tests](./python-examples/test_order_totals.py) demonstrate assertions, boundary cases and invalid input using Python's unittest module.
+
+Run from the repository root with `python -m unittest discover -s python-examples`.
