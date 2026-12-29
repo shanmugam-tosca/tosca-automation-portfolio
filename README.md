@@ -88,3 +88,17 @@ End-to-End Test Completion
 ---
 
 ⭐ **Thank you for visiting my QA Automation portfolio!**
+
+
+## Robot Framework practice
+
+[Order total test suite](./robot-automation/order_totals.robot) demonstrates reusable keywords and assertions using synthetic order data.
+
+With Python and Robot Framework installed, run from the repository root.
+
+```bash
+python -m pip install robotframework
+robot --outputdir results robot-automation/order_totals.robot
+```
+
+The results directory contains the execution log and report.
